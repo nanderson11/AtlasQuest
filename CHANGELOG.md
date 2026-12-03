@@ -1,8 +1,10 @@
 # Changelog
 
-## 5.9.0 -
+## 5.9.0 - December 2, 2026
 ### Added
 - Forever: Added quests for Alcaz Prison
+### Changed
+- Retail: Update TOC to 12.1.7
 
 ## 5.8.0 - November 22, 2026
 ### Added
