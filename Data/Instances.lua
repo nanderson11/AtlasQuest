@@ -93,7 +93,7 @@ AQInstances = {
 		["Atlas_ClassicWoW\\Images\\CF_CityofDalaranB"] = 2959,
 		["Atlas_ClassicWoW\\Images\\CF_DrownedCity"] = 2970,
 		["Atlas_ClassicWoW\\Images\\CF_KroldokStronghold"] = 3039,
-		--["Atlas_ClassicWoW\\Images\\CF_AlcazPrison"] = 2994,
+		["Atlas_ClassicWoW\\Images\\CF_AlcazPrison"] = 2994,
 		--["Atlas_ClassicWoW\\Images\\CF_BlackmawHold"] = 2974,
 		--["Atlas_ClassicWoW\\Images\\CF_TheShapersTerrace"] = 3001,
 

@@ -2916,6 +2916,53 @@ L["Quest_97196_Location"] = "Sutara Plainstalker (Mulgore - Skywatcher Plateau; 
 L["Quest_97196_Note"] = "The Coldbringer's Eye is a blue orb next to Amnennar the Coldbringer "..YELLOW.."[6]"..WHITE..".";
 L["Quest_97196_RewardText"] = AQ_NONE;
 
+L["Quest_96772_Name"] = "The Dragon's Journal";
+L["Quest_96772_Objective"] = "Recover Zarla's Journal from the depths of Alcaz Prison.";
+L["Quest_96772_Location"] = "Archmage Lan'dalock (Alterac Mountains - Dalaran; "..YELLOW.."15.6, 73.6"..WHITE..")";
+L["Quest_96772_Note"] = "Zarla's Journal drops from Blazeroar "..YELLOW.."[5]"..WHITE..".";
+L["Quest_96772_RewardText"] = AQ_NONE;
+
+L["Quest_96381_Name"] = "A Bit of Wet Work";
+L["Quest_96381_Objective"] = "Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary.";
+L["Quest_96381_Location"] = "Sully McCleary (Dustwallow Marsh - Theramore Isle; "..YELLOW.."63.4, 42.6"..WHITE..")";
+L["Quest_96381_Note"] = "Ca'zass's Head drops from Tidemistress Ca'zass "..YELLOW.."[3]"..WHITE..".";
+L["Quest_96381_RewardText"] = WHITE.."1"..AQ_OR..WHITE.."2"..AQ_OR..WHITE.."3";
+L["Quest_96381_PreQuest"] = "The Return of the King?";
+
+L["Quest_95262_Name"] = "The Secret Prison";
+L["Quest_95262_Objective"] = "Enter Alcaz Prison and learn what became of the King of Stormwind.";
+L["Quest_95262_Location"] = "Sully McCleary (Dustwallow Marsh - Theramore Isle; "..YELLOW.."63.4, 42.6"..WHITE..")";
+L["Quest_95262_Note"] = "";
+L["Quest_95262_RewardText"] = AQ_NONE;
+L["Quest_95262_PreQuest"] = "The Return of the King?";
+L["Quest_95262_FollowQuest"] = "Somber News";
+
+L["Quest_95309_Name"] = "No Orc Left Behind";
+L["Quest_95309_Objective"] = "Enter the Alcaz Prison and find Commander Folkar.";
+L["Quest_95309_Location"] = "Sergeant Ulka (Dustwallow Marsh - Alcaz Island; "..YELLOW.."71.3, 18.9"..WHITE..")";
+L["Quest_95309_Note"] = "";
+L["Quest_95309_RewardText"] = AQ_NONE;
+L["Quest_95309_PreQuest"] = "Right Place, Wrong Time";
+
+L["Quest_96332_Name"] = "A Little Payback";
+L["Quest_96332_Objective"] = "Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sergeant Ulka.";
+L["Quest_96332_Location"] = "Sergeant Ulka (Dustwallow Marsh - Alcaz Island; "..YELLOW.."71.3, 18.9"..WHITE..")";
+L["Quest_96332_Note"] = "Ca'zass's Head drops from Tidemistress Ca'zass "..YELLOW.."[3]"..WHITE..".";
+L["Quest_96332_RewardText"] = WHITE.."1"..AQ_OR..WHITE.."2"..AQ_OR..WHITE.."3";
+
+L["Quest_96334_Name"] = "Blood Red Bandanas";
+L["Quest_96334_Objective"] = "Enter Alcaz Prison and collect 8 Blood Red Bandanas from the human guards there.";
+L["Quest_96334_Location"] = "Sergeant Ulka (Dustwallow Marsh - Alcaz Island; "..YELLOW.."71.3, 18.9"..WHITE..")";
+L["Quest_96334_Note"] = "";
+L["Quest_96334_RewardText"] = WHITE.."1"..AQ_OR..WHITE.."2";
+
+L["Quest_96335_Name"] = "The Man in the Iron Chains";
+L["Quest_96335_Objective"] = "Recover the Alcaz Shackle Key from The Questioner in Alcaz Prison.";
+L["Quest_96335_Location"] = "";
+L["Quest_96335_Note"] = "The Questioner boss must still be alive to get this quest.";
+L["Quest_96335_RewardText"] = AQ_NONE;
+L["Quest_96335_FollowQuest"] = "More Valuable Than Gold";
+
 -- Placeholder
 --[[
 L["Quest__Name"] = "Dead";

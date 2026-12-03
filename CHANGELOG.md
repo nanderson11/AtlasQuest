@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.9.0 -
+### Added
+- Forever: Added quests for Alcaz Prison
+
 ## 5.8.0 - November 22, 2026
 ### Added
 - Forever: Added quests for City of Dalaran, Drowned City and Krol'dok Stronghold. Note that these maps are only in original Atlas, not Atlas (fork).
